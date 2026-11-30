@@ -31,6 +31,7 @@
 | `docs/plans/` | 작업별 PLAN·상태·검증 결과. README는 PLAN 목록과 status만 표시 |
 | `docs/decisions/` | 기술 선택·이유·대체 관계 |
 | `docs/todo/` | 앞으로 할 작업의 간단한 목록. 상세 기획·PLAN·검증 기록은 담당 문서에서 관리 |
+| `docs/todo/pre-production/development-order/` | 2026-11-30 사용자 지정 위치. 프로토타입 개발 순서의 사전준비 검토안·주제별 선행 조건과 확인 기준. 게임 규칙·기술 결정·실행 PLAN의 원본은 각 담당 위치에 유지 |
 | `scripts/` | 저장소 문서 검사·개발 도구 자동화. Unity C# 코드와 구분 |
 
 기존 문서의 파일명·소문자·숫자 분류를 Unity 폴더 규칙에 맞추기 위해 바꾸지 않는다.
