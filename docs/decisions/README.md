@@ -48,3 +48,5 @@
 | [TECH-017](TECH-017-laboratory-world-rendering.md) | 연구소 월드 카메라·Tilemap·SpriteRenderer와 uGUI 투영 | [PLAN-027](../plans/PLAN-027-laboratory-tilemap-and-sprite-rendering.md) |
 | [TECH-018](TECH-018-creature-movement-interpolation.md) | 읽기 전용 이동 관찰·화면 소유 보간·표시와 입력 게시·세션 수명 | [PLAN-028](../plans/PLAN-028-creature-movement-interpolation.md) |
 | [TECH-019](TECH-019-facility-art-and-committed-events.md) | 시설별 프레임·실제 생산/이전 성공 관찰·화면 소유 반응 | [PLAN-029](../plans/PLAN-029-laboratory-processing-cultivation-storage-art.md) |
+| [TECH-020](TECH-020-balance-so-runtime-state.md) | 프로토타입의 종류별 밸런스 SO와 개체별 런타임 상태, 본편의 SO 적용 방향 | [사전준비 1단계](../todo/pre-production/development-order/01-data-and-state.md) |
+| [TECH-021](TECH-021-prototype-scene-flow.md) | 첫 프로토타입의 네 씬, 시작 선택 세 단계, 모든 씬 전환의 공용 로딩 | [사전준비 10단계](../todo/pre-production/development-order/10-session-and-content.md) |

@@ -16,9 +16,9 @@
 
 | 역할 폴더 | 책임 | 기능 하위 폴더 예시 |
 | --- | --- | --- |
-| `Data/` | JSON 취득 계약·파서·DTO·읽기 전용 Data·SO 바인딩·Registry. 개별 실행 상태를 두지 않음 | `Definitions/` 아래 `Resource/`, `Facility/`, `Creature/` |
+| `Data/` | 생명체·시설 등 종류별 밸런스를 편집하는 ScriptableObject(SO) 클래스와 정의 참조 | `Definitions/` 아래 `Resource/`, `Facility/`, `Creature/` |
 | `Core/` | 이 게임의 공통 실행 기반. Thing·컴포넌트·식별·단일 소속·Map | `Things/`, `Resource/`, `Spatial/` |
-| `Gameplay/` | 건설·생산·운반·배양·생명체 행동 등 기능별 게임 규칙 | `Construction/`, `Production/`, `Logistics/`, `Creature/`, 필요 시 `Player/` |
+| `Gameplay/` | 건설·생산·운반·배양 등 기능별 규칙과 해당 기능이 소유하는 개체별 런타임 상태 | `Construction/`, `Production/`, `Logistics/`, `Creature/`, 필요 시 `Player/` |
 | `GameFlow/` | 한 판의 준비·진행 단계·전환·정지·다시 시작 조정 | `Session/`, `Transitions/`, `Progression/` |
 | `Persistence/` | 저장 데이터·직렬화·파일 입출력·상태 복원. 규칙의 원본 상태는 소유하지 않음 | `Snapshots/`, `Serialization/`, `Storage/`, `Restoration/` |
 | `Presentation/` | 화면·입력·UI·시각 효과·Unity 실행 연결. 공통 명령 전달과 상태 표시 | `UI/`, `VFX/`, `Input/`, `Bootstrap/`, `Diagnostics/` |
@@ -32,6 +32,7 @@
 ## 책임 경계
 
 - 타입·파일·폴더 이름과 Manager 기준은 [명명 규칙](naming.md)을 따른다.
+- 밸런스 원본인 SO 에셋은 [프로젝트 구조](project-structure.md)에 따라 `Assets/SO/`에 둔다. 예를 들어 운반량의 생성 범위는 종별 SO에서 편집하고, 배양 때 정해진 실제 운반량과 현재 짐은 생명체마다 생성한 일반 C# 런타임 객체에 둔다. 같은 종의 객체들은 하나의 SO를 읽기 전용으로 참조한다. [TECH-020](../decisions/TECH-020-balance-so-runtime-state.md)
 - 같은 기능 이름은 여러 역할에서 사용할 수 있다. `Gameplay/Creature`는 행동 규칙, `Presentation/Creature`는 생명체 표시를 담당한다.
 - `Data` 정의가 Thing·Map·화면 같은 실행 객체를 참조하지 않게 한다. 여러 정의가 공유하는 타입은 `Data/Definitions/` 범위에 둘 수 있다.
 - `Core`는 범용 프레임워크를 뜻하지 않는다. 정의를 참조하는 공통 게임 기반이며 Gameplay·GameFlow·Presentation에 의존하지 않게 한다.
@@ -50,6 +51,8 @@
 - 어셈블리 경계 변경이 필요하면 이유·의존 관계·검증을 PLAN과 기술 결정에 기록한다. 컴파일 경계 보존 절차는 [Unity 6.3 공식 문서](https://docs.unity3d.com/6000.3/Documentation/Manual/assembly-definitions-intro.html)를 참고한다.
 
 ## 기존 코드의 이관 기준
+
+기존 구현의 `Data/`에는 JSON 취득 계약·파서·DTO와 SO를 결합하는 코드가 있다. 이 구조의 도입 배경은 [TECH-012](../decisions/TECH-012-topic-json-catalog.md)에 기록돼 있다.
 
 | 이관 전 범위 | 목적지 기준 |
 | --- | --- |

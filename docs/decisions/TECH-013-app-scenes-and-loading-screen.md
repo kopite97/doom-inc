@@ -1,6 +1,6 @@
 # TECH-013 앱 씬 전환과 공용 로딩 화면
 
-- 상태: 채택
+- 상태: 기존 구현에 채택. 첫 프로토타입의 제품 씬 구성은 [TECH-021](TECH-021-prototype-scene-flow.md)에서 갱신했다.
 - 날짜: 2026-11-02, 2026-11-04 보완
 - 작업: [PLAN-016](../plans/PLAN-016-bootstrap-title-and-scene-flow.md), [PLAN-023](../plans/PLAN-023-loading-progress-feel-and-mulmaru-tmp.md)
 - 기준: [씬 흐름 지침](../agents/scene-flow.md), [GameFlow](../game-design-deprecated/05-development/01-architecture/game-flow.md)

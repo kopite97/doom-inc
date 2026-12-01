@@ -31,6 +31,7 @@
 | 플레이 경험 | [화면과 상호작용](experience/interface.md) | 행동 이해·배경설명·PC UI |
 | 플레이 경험 | [아트 디렉션](experience/art-direction.md) | 귀엽고 기괴한 블랙코미디·수림 평지 시작·대표 장면과 표현 논의 |
 | 플레이 경험 | [사운드 디렉션](experience/sound-direction.md) | 편안한 운영과 가끔 이상하고 우스운 소리·말랑하고 귀여운 슬라임 |
-| 개발 | [개발 로드맵](development/roadmap.md) | 기존 개발 순서·선행 관계 참고용. 첫 프로토타입에는 적용하지 않음 |
+| 개발 | [첫 프로토타입 개발 순서](../todo/pre-production/development-order/README.md) | 11단계의 선행 조건·작업 범위·확인 기준 |
+| 개발 | [개발 로드맵](development/roadmap.md) | 본편의 기존 개발 순서·선행 관계 참고용 |
 | 기획 관리 | [미정 사항 색인](management/open-questions.md) | 다음 논의가 필요한 질문과 원본 위치 |
 | 이전 기획 | [모바일 게임 기획 — deprecated](../game-design-deprecated/README.md) | 이전 모바일 프로토타입 기획 보관본 |

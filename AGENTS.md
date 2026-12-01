@@ -24,7 +24,8 @@
 | 객체 형태·Unity 의존성·소유와 수명·싱글톤·static 판단 | [객체 설계](docs/agents/object-design.md) |
 | 초기 기능 설계·구현·기존 코드 변경의 추상화·공통화·재사용 판단 | [추상화 기준](docs/agents/abstraction.md) |
 | Thing·SO·Job·Map·저장·GameFlow 설계 및 변경 | [아키텍처](docs/agents/architecture.md) |
-| 밸런스 편집창 사용·JSON 항목/주제·DTO 수치 필드 추가 | [밸런스 편집과 데이터 확장](docs/agents/balance-editor.md) |
+| 밸런스 SO 편집·개체별 런타임 상태 설계 | [프리팹 편집과 데이터 분리](docs/agents/implementation.md#프리팹-편집과-데이터-분리) |
+| 기존 JSON 밸런스 편집창·DTO 유지보수 | [밸런스 편집과 데이터 확장](docs/agents/balance-editor.md) |
 | 씬별 책임·초기화·씬 전환·Editor 직접 실행 | [씬 흐름](docs/agents/scene-flow.md) |
 | 제품 텍스트·번역 키·CSV·언어 설정·Localization | [텍스트와 Localization](docs/agents/localization.md) |
 | 외부 연출 에셋 선택·조합·지침 탐색 | [외부 연출 에셋 MAP](docs/agents/presentation-effects.md) |
@@ -46,7 +47,8 @@
 | 찾는 정보 | 위치 |
 | --- | --- |
 | 승인된 게임 규칙 | [기획 MAP](docs/game-design/README.md)의 주제 문서 |
-| 전체 단계·단계별 확인 기준 | [개발 로드맵](docs/game-design/development/roadmap.md). 개별 게임 규칙은 기획 MAP의 주제 문서 |
+| 첫 프로토타입 개발 순서·선행 조건·단계별 확인 기준 | [프로토타입 개발 순서 MAP](docs/todo/pre-production/development-order/README.md)에서 해당 단계 확인 |
+| 본편의 기존 개발 순서 참고 | [개발 로드맵](docs/game-design/development/roadmap.md#적용-범위) |
 | 현재 작업·진행·다음 행동·검증 결과 | [PLAN MAP](docs/plans/README.md)의 유일한 active PLAN |
 | 독립 Sprite 요청·수령·적용·검수 상태 | [아트 요청 절차](docs/agents/art-assets.md#sprite-requests)의 PLAN 번호별 요청 README |
 | 기술 선택·이유·대체 관계 | [기술 결정 MAP](docs/decisions/README.md) |

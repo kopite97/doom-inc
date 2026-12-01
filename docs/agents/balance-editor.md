@@ -3,7 +3,7 @@
 적용: 게임 수치 조정·QA, 기존 JSON 항목 추가, DTO 밸런스 필드·새 JSON 주제 연결.
 탐색: [작업 MAP](../../AGENTS.md), [JSON 형식·필수 필드·호환 해시](../../UnityProject/Assets/JSON/Balance/README.md), [아키텍처](architecture.md), [검증](verification.md).
 구현·검증 이력은 [PLAN-043](../plans/PLAN-043-game-balance-editor.md)을 참조한다. 아래 예시는 사용법이며 기본 밸런스 변경 지시가 아니다.
-2026-11-30부터 새 프로토타입은 기존 구현을 사용하지 않는다. 이 문서는 기존 편집창의 사용 기록이며, 새 편집 방식과 데이터 원본은 [프리팹 편집과 데이터 분리](implementation.md#프리팹-편집과-데이터-분리)에서 별도로 논의한다.
+이 문서는 기존 JSON 편집창의 사용 기록이다. 새 프로토타입의 SO 편집·적용 기준은 [프리팹 편집과 데이터 분리](implementation.md#프리팹-편집과-데이터-분리)를 따른다.
 
 ## 기존 수치를 수정하고 게임에 적용하기
 

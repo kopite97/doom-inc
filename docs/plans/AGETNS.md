@@ -1,7 +1,7 @@
 # PLAN 관리 지침
 
 PLAN은 검증 가능한 작업 단위의 목표·범위·현재 진행·다음 행동을 기록한다.
-전체 구현 순서와 단계별 확인 기준은 [개발 로드맵](../game-design/development/roadmap.md), 게임 규칙은 [기획 MAP](../game-design/README.md)에서 확인한다. deprecated 로드맵은 자동 적용하지 않는다.
+첫 프로토타입 PLAN을 작성하거나 재개할 때는 [프로토타입 개발 순서 MAP](../todo/pre-production/development-order/README.md)에서 해당 단계의 선행 조건과 확인 기준을 찾는다. 게임 규칙은 [기획 MAP](../game-design/README.md)의 주제 문서를 따른다. [본편의 기존 개발 로드맵](../game-design/development/roadmap.md#적용-범위)은 본편 순서의 참고 자료다.
 이 지침은 [루트 MAP](../../AGENTS.md)에서 명시적으로 읽으며, PLAN 목록은 [README](README.md)에서 찾는다.
 
 ## 현재 작업 찾기
