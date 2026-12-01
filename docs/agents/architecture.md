@@ -6,7 +6,7 @@
 ## 기준 읽기
 
 1. active PLAN의 변경 범위와 [새 기획 MAP](../game-design/README.md)의 확정 방향을 확인한다. 새 로드맵이 작성됐으면 해당 단계도 확인한다.
-2. 새 기획에서 연결한 시스템 구조와 [구현 지침](implementation.md#프리팹-편집과-데이터-분리)을 읽는다. 새 프로토타입의 밸런스·상태 설계는 [TECH-020](../decisions/TECH-020-balance-so-runtime-state.md)을 따른다. 이전 Thing 구조는 과거 구현 기록이다.
+2. 새 기획에서 연결한 시스템 구조와 [구현 지침](implementation.md#프리팹-편집과-데이터-분리)을 읽는다. 프로토타입·본편의 밸런스 방향은 [TECH-020](../decisions/TECH-020-balance-so-runtime-state.md), 상태 소유·ID·저장 복원 계약은 [TECH-022의 적용 범위와 본문](../decisions/TECH-022-prototype-state-and-persistence-contracts.md#적용-범위)을 읽고 따른다. 이전 Thing 구조는 과거 구현 기록이다.
 3. 단계 전환·시작·복원 작업이면 새 기획의 게임 흐름과 [씬 흐름 지침](scene-flow.md)을 확인한다. 미정 게임 규칙을 이전 GameFlow로 자동 확정하지 않는다.
 4. 생산·운반·공간 등 상세 규칙은 [기획 MAP](../game-design/README.md)의 담당 문서에서 확인한다.
 5. 코드 위치·기능별 분류는 [스크립트 구조](script-structure.md)를 따른다. 폴더 분류를 상태 소유나 어셈블리 분할과 혼동하지 않는다.
@@ -15,6 +15,9 @@
 8. 객체 형태·Unity 의존성·소유와 수명·공유 방식은 [객체 설계 지침](object-design.md)을 따른다.
 9. 초기 기능 구현과 기존 코드 변경의 공통 책임·교체 경계·재사용 수단은 [추상화 기준](abstraction.md)을 따른다.
 10. 제품 문구·정의 표시 이름 키·언어 수명은 [텍스트와 Localization](localization.md)을 따른다.
+11. 프로토타입·본편의 개체 수명·상태 갱신·View 연결·시설 가동을 다루면 [TECH-026](../decisions/TECH-026-entity-lifecycle-and-update-ownership.md)의 종류별 단일 책임과 단계별 적용을 읽는다. 기능별 독립 등록 관리자를 추가하기 전에 해당 기준을 확인한다.
+
+12. 첫 배양·조수 작업·개체별 능력치/트레잇은 [TECH-027](../decisions/TECH-027-first-cultivation-and-individual-stats.md)의 생성/복원 경계와 후속 단계 구분을 함께 읽는다.
 
 이 문서는 변경 시 확인할 경계를 안내한다. 게임 수치·예약 예외·레시피의 원본을 복제하지 않는다.
 
@@ -26,7 +29,7 @@
 | Thing·컴포넌트 | 일반 C# 객체의 개별 상태와 소유 관계를 유지하며 화면 표현과 분리한다. |
 | Job·생산 | 개체의 행동과 시설에 남는 생산 회차 상태를 구분한다. |
 | 자원·예약 | 실물의 단일 보관처와 출고·입고 예약을 구분한다. |
-| Map·배치·경로 | 같은 공간 정보를 참조하고 배치 가능과 접근 가능을 구분한다. |
+| Map·배치·경로 | 같은 공간 정보를 참조하고 배치 가능과 접근 가능을 구분한다. 프로토타입·본편 모두 [공간 탐색 방향 TECH-024](../decisions/TECH-024-map-spatial-query-direction.md)의 요청·제안과 선택 경계를 확인한다. |
 | 외부 활동 | Map에서 제외된 개체의 존재·성과 상태를 유지한다. |
 | 저장·복원 | 고유 ID·관계·최초 생성 순서와 현재 구현 범위의 상태가 이어지는지 확인한다. |
 | GameFlow | 한 판의 전환과 각 담당 시스템의 상태 소유를 구분한다. |

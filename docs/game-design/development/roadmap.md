@@ -6,6 +6,8 @@
 
 ## 적용 범위
 
+본편의 상태·저장 설계는 [구현 지침](../../agents/implementation.md#프리팹-편집과-데이터-분리)과 [공통 계약 TECH-022](../../decisions/TECH-022-prototype-state-and-persistence-contracts.md#적용-범위), [저장 정책](../experience/wireframes/session/README.md#저장과-재개)을 적용한다. 2026-12-01 사용자 요청으로 PLAN-044의 설계 결과를 본편 기준으로 확대했으며 구현·검증 완료를 뜻하지 않는다.
+
 첫 프로토타입 개발은 [프로토타입 개발 순서 MAP](../../todo/pre-production/development-order/README.md)에서 해당 단계를 확인한다. 각 단계의 PLAN은 [확정한 프로토타입 범위](../../agents/pre-production/direction/scope.md#첫-프로토타입의-범위)에 맞춰 준비한다. 이 문서는 2026-11-30 사용자 결정에 따라 본편의 기존 개발 순서를 참고할 때 사용한다.
 
 **커맨더 자체는 프로토타입 범위에 포함하지 않는다.** 공통 연구의 끝점은 커맨더 배양 연구 직전이다. 아래 기초 커맨더 단계나 이를 선행 조건으로 둔 순서를 프로토타입에 적용하지 않는다. 기존 단계표를 프로토타입용으로 축소·대체하거나 폐기한 것으로 해석하지 않는다.

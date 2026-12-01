@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "script eval",
+    "parameters": {
+      "code": "DoomInc.Prototype.Editor.PrefabAuthoringSetup.Capture(\"idle-01.png\"); return DoomInc.Prototype.Editor.PrefabAuthoringSetup.DescribePreview();"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "frame": 37196,
+        "realtime": 65.9123,
+        "ShowUI": true,
+        "DisplayScale": 0.75,
+        "screen": {
+          "width": 1280,
+          "height": 720
+        },
+        "camera": {
+          "orthographicSize": 5,
+          "position": "(0.00, 0.00, -10.00)"
+        },
+        "creatures": [
+          {
+            "health": 100,
+            "FrameIndex": 2,
+            "Paused": false,
+            "motion": "Idle",
+            "sprite": "PrototypeSupport_Idle_Down_03",
+            "bounds": "(0.75, 0.75, 0.08)",
+            "bubbles": 1
+          },
+          {
+            "health": 100,
+            "FrameIndex": 2,
+            "Paused": false,
+            "motion": "Idle",
+            "sprite": "PrototypeSupport_Idle_Down_03",
+            "bounds": "(0.75, 0.75, 0.08)",
+            "bubbles": 1
+          }
+        ],
+        "facilities": [
+          {
+            "durability": 200,
+            "FrameIndex": 2,
+            "sprite": "Cultivation_Idle_03",
+            "bounds": "(1.50, 1.50, 0.08)"
+          },
+          {
+            "durability": 200,
+            "FrameIndex": 2,
+            "sprite": "Cultivation_Idle_03",
+            "bounds": "(1.50, 1.50, 0.08)"
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Dev\\Unity\\Doom_Inc\\UnityProject"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

@@ -45,3 +45,8 @@
 | [PLAN-041](PLAN-041-destruction-results-art.md) | 생체 군락의 행성 점령·결과 화면 아트 제작·적용 | `art` | `completed` |
 | [PLAN-042](PLAN-042-art-integration-review.md) | 정식 아트 일괄 적용·전체 통합 검증·잔여 임시 표현 정리 | `art` | `completed` |
 | [PLAN-043](PLAN-043-game-balance-editor.md) | DTO 메타데이터 기반 게임 밸런스 JSON 편집창·SO Inspector 연결 | `development` | `completed` |
+| [PLAN-044](PLAN-044-prototype-data-state-and-save-contracts.md) | 프로토타입 1단계 데이터·상태·저장 계약 설계 | `development` | `completed` |
+| [PLAN-045](PLAN-045-prototype-prefab-authoring.md) | 프로토타입 대표 프리팹과 편집·동작 검증 기반 | `development` | `completed` |
+| [PLAN-046](PLAN-046-prototype-world-and-spatial-foundation.md) | 프로토타입 맵·공간 탐색·이동·세션 저장 기반 | `development` | `completed` |
+| [PLAN-047](PLAN-047-prototype-first-cultivation.md) | 프로토타입 4단계 조수의 첫 배양 | `development` | `completed` |
+| [PLAN-048](PLAN-048-prototype-autonomous-work-and-construction.md) | 프로토타입 5단계 자율 작업과 첫 건설 | `development` | `proposed` |

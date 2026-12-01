@@ -1,0 +1,343 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: PrototypeWorld_en
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: en
+  m_SharedData: {fileID: 11400000, guid: b3fb72ac43700c94180a6ccb818f2193, type: 2}
+  m_Metadata:
+    m_Items:
+    - rid: 286932987049410671
+  m_TableData:
+  - m_Id: 46019
+    m_Localized: Arrived
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46030
+    m_Localized: Cancel
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46021
+    m_Localized: Cancelled
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46003
+    m_Localized: Elapsed {seconds:N0}s
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 46004
+    m_Localized: "Paused \xB7 {seconds:N0}s"
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 46014
+    m_Localized: "Health {health:N0} \xB7 {state}"
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 46015
+    m_Localized: Durability {durability:N0}
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 46022
+    m_Localized: Idle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46027
+    m_Localized: This save is incompatible. The original file is preserved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46002
+    m_Localized: "WASD pan \xB7 Wheel zoom \xB7 Middle drag \xB7 Click select"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46011
+    m_Localized: Creature
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46012
+    m_Localized: Facility
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46013
+    m_Localized: Natural object
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46008
+    m_Localized: Load
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46026
+    m_Localized: Load failed. Current progress is preserved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46025
+    m_Localized: Saved progress restored.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46018
+    m_Localized: Moving
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46005
+    m_Localized: Pause
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46029
+    m_Localized: Restore backup
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46028
+    m_Localized: The latest save could not be loaded. Restore the previous valid
+      save from {timestamp}? Progress after that time will be lost.
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 46006
+    m_Localized: Resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46007
+    m_Localized: Save
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46024
+    m_Localized: Save failed. Progress is preserved. Please retry.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46023
+    m_Localized: Progress saved.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46017
+    m_Localized: Finding path
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46010
+    m_Localized: "{kind} #{id:N0} \xB7 Cell {x:N0} / {y:N0}"
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 46009
+    m_Localized: Select an entity to inspect its state.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46001
+    m_Localized: Forest laboratory
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46020
+    m_Localized: Unreachable
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46016
+    m_Localized: Waiting for path
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46031
+    m_Localized: The laboratory could not be prepared. Please retry.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 46032
+    m_Localized: Retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47007
+    m_Localized: The assistant is preparing the first cultivation.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47008
+    m_Localized: First cultivation is already underway.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47001
+    m_Localized: Assistant
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47030
+    m_Localized: Biomass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47029
+    m_Localized: Your first mint creature is born. Select it to inspect its abilities.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47003
+    m_Localized: Human
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47009
+    m_Localized: First cultivation complete
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47006
+    m_Localized: Start first cultivation
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47026
+    m_Localized: Cultivating with the portable tool
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47040
+    m_Localized: Cultivation {progress:N1} / {required:N0}
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 47023
+    m_Localized: Finding material
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47035
+    m_Localized: Select me and start the first cultivation. I will gather nearby
+      biomass and cultivate one creature.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47025
+    m_Localized: Gathering biomass
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47011
+    m_Localized: Creature capacity reached.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47028
+    m_Localized: Waiting for your first instruction
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47039
+    m_Localized: Material {amount:N0} / {required:N0}
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 47033
+    m_Localized: "For a base\u2026 this place has a lot of trees."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47034
+    m_Localized: We can cultivate the workforce on site. The tool is ready.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47004
+    m_Localized: Mint creature
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47024
+    m_Localized: Moving to material
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47005
+    m_Localized: Continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47014
+    m_Localized: Waiting for a free birth cell.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47010
+    m_Localized: Not enough biomass to gather.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47013
+    m_Localized: Waiting for a route to the material.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47017
+    m_Localized: Your first creature is here
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47015
+    m_Localized: "FIRST LIFE \xB7 Select the assistant"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47016
+    m_Localized: "FIRST LIFE \xB7 Cultivation in progress"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47002
+    m_Localized: Protagonist
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47020
+    m_Localized: Select a character or creature
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47036
+    m_Localized: "Health {health:N0}/{maximum:N0} \xB7 Speed {speed:N2} cells/s"
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 47032
+    m_Localized: Stone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47037
+    m_Localized: 'Trait: {trait}
+
+      Holding cost: {cost:N0}'
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  - m_Id: 47021
+    m_Localized: None
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47022
+    m_Localized: "Swift \xB7 Movement speed +10%"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47019
+    m_Localized: 'Tutorial: Off'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47018
+    m_Localized: 'Tutorial: On'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47012
+    m_Localized: This task is not available right now.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47027
+    m_Localized: Ready for birth
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47031
+    m_Localized: Wood
+    m_Metadata:
+      m_Items: []
+  - m_Id: 47038
+    m_Localized: "Gather {harvest:N1}/s \xB7 Cultivate {cultivation:N1}/s"
+    m_Metadata:
+      m_Items:
+      - rid: 286932987049410671
+  references:
+    version: 2
+    RefIds:
+    - rid: 286932987049410671
+      type: {class: SmartFormatTag, ns: UnityEngine.Localization.Metadata, asm: Unity.Localization}
+      data:
+        m_Entries: 
+        m_SharedEntries:
+        - id: 46003
+        - id: 46004
+        - id: 46014
+        - id: 46015
+        - id: 46028
+        - id: 46010
+        - id: 47040
+        - id: 47039
+        - id: 47036
+        - id: 47037
+        - id: 47038

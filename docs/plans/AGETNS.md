@@ -4,7 +4,13 @@ PLAN은 검증 가능한 작업 단위의 목표·범위·현재 진행·다음 
 첫 프로토타입 PLAN을 작성하거나 재개할 때는 [프로토타입 개발 순서 MAP](../todo/pre-production/development-order/README.md)에서 해당 단계의 선행 조건과 확인 기준을 찾는다. 게임 규칙은 [기획 MAP](../game-design/README.md)의 주제 문서를 따른다. [본편의 기존 개발 로드맵](../game-design/development/roadmap.md#적용-범위)은 본편 순서의 참고 자료다.
 이 지침은 [루트 MAP](../../AGENTS.md)에서 명시적으로 읽으며, PLAN 목록은 [README](README.md)에서 찾는다.
 
+프로토타입·본편 모두 상태·SO·ID·저장·복원을 다루는 PLAN을 작성하거나 재개할 때는 [공통 계약 TECH-022](../decisions/TECH-022-prototype-state-and-persistence-contracts.md#적용-범위)와 [저장 정책](../game-design/experience/wireframes/session/README.md#저장과-재개)을 읽고 기준 문서에 연결한다. 해당 범위의 상태·실패·복원 검증을 PLAN에 반영하며, PLAN-044의 설계 완료를 런타임 검증 완료로 승계하지 않는다.
+
+첫 배양·조수 작업·개체별 능력치/트레잇을 다루는 PLAN은 [TECH-027](../decisions/TECH-027-first-cultivation-and-individual-stats.md)을 함께 읽는다. 4단계 초기값과 후속 작업/연구/전투 범위를 구분한다.
+
 ## 현재 작업 찾기
+
+프로토타입·본편의 개체 생성/제거·상태 갱신·시설 가동·View 연결을 다루는 PLAN은 [TECH-026](../decisions/TECH-026-entity-lifecycle-and-update-ownership.md)을 기준 문서에 연결한다. 상태 원본·종류별 수명 담당자·실제 갱신 주기·실패/복원 검증을 지정하고, 아직 구현하지 않을 기능은 해당 후속 단계와 이 지침의 접근 경로만 명시한다. 빈 Manager·가상 상태를 앞당겨 만들지 않는다.
 
 - 실제 PLAN은 이 디렉터리의 `PLAN-NNN-주제.md` 파일이다. README·AGETNS·템플릿은 PLAN이 아니다.
 - 타입과 상태의 원본은 각 PLAN 상단의 `type`·`status` 필드다. README의 type·status 열은 원본을 보여주는 요약이다.

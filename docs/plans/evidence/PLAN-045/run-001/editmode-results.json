@@ -1,0 +1,77 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "test run",
+    "parameters": {
+      "mode": "editor",
+      "filter": "DoomInc.Tests.PrefabAuthoringTests"
+    },
+    "result": {
+      "Summary": {
+        "Total": 6,
+        "Passed": 6,
+        "Failed": 0,
+        "Skipped": 0,
+        "Inconclusive": 0
+      },
+      "Results": [
+        {
+          "FullName": "DoomInc.Tests.PrefabAuthoringTests.EditingLinkedBalanceChangesNewInstancesAndRestoresAsset",
+          "Status": "Passed",
+          "Duration": 0.0833524,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "DoomInc.Tests.PrefabAuthoringTests.FrameTimingMatchesDeliveredArtAndMissingFrameIsRejected",
+          "Status": "Passed",
+          "Duration": 0.003048,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "DoomInc.Tests.PrefabAuthoringTests.MissingOrInvalidDefinitionsFailExplicitly",
+          "Status": "Passed",
+          "Duration": 0.0004667,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "DoomInc.Tests.PrefabAuthoringTests.PrefabReferencesLoadAndMissingDefinitionFails",
+          "Status": "Passed",
+          "Duration": 0.0040772,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "DoomInc.Tests.PrefabAuthoringTests.RepeatedSetupPreservesEditedValuesAndAssetGuids",
+          "Status": "Passed",
+          "Duration": 0.0708479,
+          "Message": null,
+          "StackTrace": null
+        },
+        {
+          "FullName": "DoomInc.Tests.PrefabAuthoringTests.SharedDefinitionsDoNotShareHealthOrDurability",
+          "Status": "Passed",
+          "Duration": 0.0011435,
+          "Message": null,
+          "StackTrace": null
+        }
+      ],
+      "Duration": 4.22,
+      "StatusPath": null,
+      "Mode": "EditMode",
+      "FilterApplied": "testname: DoomInc.Tests.PrefabAuthoringTests",
+      "success": true,
+      "result": null
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Dev\\Unity\\Doom_Inc\\UnityProject"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

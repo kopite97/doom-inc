@@ -1,0 +1,243 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "script eval",
+    "parameters": {
+      "code": "return DoomInc.Prototype.Editor.PrefabAuthoringSetup.DescribeAssets();"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "assets": [
+          {
+            "path": "Assets/Prefabs/Creature/MintCreature.prefab",
+            "guid": "41583b3ed4dd7944587453f889bd850d"
+          },
+          {
+            "path": "Assets/Prefabs/Facility/CultivationFacility.prefab",
+            "guid": "07b8349eb6316a6448ceca963b42da56"
+          },
+          {
+            "path": "Assets/Prefabs/UI/SpeechBubble/Temp_SpeechBubble.prefab",
+            "guid": "f3e450799ecac2247868a013216e16ac"
+          },
+          {
+            "path": "Assets/Scenes/Diagnostics/Authoring/PrefabAuthoring.unity",
+            "guid": "6d14b542b5444254ab40348acbdf9605"
+          },
+          {
+            "path": "Assets/SO/Creature/MintCreatureBalance.asset",
+            "guid": "432e2223ee6b90d4a9c81fd3f67d94dc"
+          },
+          {
+            "path": "Assets/SO/Facility/CultivationFacilityBalance.asset",
+            "guid": "e452d65fc96de634bbd6742d97889ab2"
+          },
+          {
+            "path": "Assets/SO/Presentation/Creature/MintCreatureAnimation.asset",
+            "guid": "4e16fe2b968a3e34da3ab1801bd495d4"
+          },
+          {
+            "path": "Assets/SO/Presentation/Facility/CultivationFacilityAnimation.asset",
+            "guid": "7221f61a50f22d74abef2eeaa0c994e6"
+          }
+        ],
+        "developmentBalance": {
+          "DefinitionId": "mint-creature",
+          "MaximumHealth": 100,
+          "HoldingCost": 1,
+          "facilityDurability": 200
+        },
+        "sprites": [
+          {
+            "name": "MintCreatureAnimation",
+            "idleSeconds": 0.25,
+            "workSeconds": 0.12,
+            "idleCount": 4,
+            "workCount": 6,
+            "frames": [
+              {
+                "name": "PrototypeSupport_Idle_Down_01",
+                "pixelsPerUnit": 32,
+                "rect": "(x:0.00, y:448.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Idle_Down_02",
+                "pixelsPerUnit": 32,
+                "rect": "(x:64.00, y:448.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Idle_Down_03",
+                "pixelsPerUnit": 32,
+                "rect": "(x:128.00, y:448.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Idle_Down_04",
+                "pixelsPerUnit": 32,
+                "rect": "(x:192.00, y:448.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Work_Down_01",
+                "pixelsPerUnit": 32,
+                "rect": "(x:128.00, y:384.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Work_Down_02",
+                "pixelsPerUnit": 32,
+                "rect": "(x:192.00, y:384.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Work_Down_03",
+                "pixelsPerUnit": 32,
+                "rect": "(x:256.00, y:384.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Work_Down_04",
+                "pixelsPerUnit": 32,
+                "rect": "(x:320.00, y:384.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Work_Down_05",
+                "pixelsPerUnit": 32,
+                "rect": "(x:384.00, y:384.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              },
+              {
+                "name": "PrototypeSupport_Work_Down_06",
+                "pixelsPerUnit": 32,
+                "rect": "(x:448.00, y:384.00, width:64.00, height:64.00)",
+                "pivot": "(32.00, 32.00)",
+                "path": "Assets/Sprites/Creature/PrototypeSupport/PrototypeSupport.png"
+              }
+            ]
+          },
+          {
+            "name": "CultivationFacilityAnimation",
+            "idleSeconds": 0.25,
+            "workSeconds": 0.15,
+            "idleCount": 4,
+            "workCount": 8,
+            "frames": [
+              {
+                "name": "Cultivation_Idle_01",
+                "pixelsPerUnit": 32,
+                "rect": "(x:0.00, y:384.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Idle_02",
+                "pixelsPerUnit": 32,
+                "rect": "(x:128.00, y:384.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Idle_03",
+                "pixelsPerUnit": 32,
+                "rect": "(x:256.00, y:384.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Idle_04",
+                "pixelsPerUnit": 32,
+                "rect": "(x:384.00, y:384.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_01",
+                "pixelsPerUnit": 32,
+                "rect": "(x:0.00, y:256.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_02",
+                "pixelsPerUnit": 32,
+                "rect": "(x:128.00, y:256.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_03",
+                "pixelsPerUnit": 32,
+                "rect": "(x:256.00, y:256.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_04",
+                "pixelsPerUnit": 32,
+                "rect": "(x:384.00, y:256.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_05",
+                "pixelsPerUnit": 32,
+                "rect": "(x:0.00, y:128.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_06",
+                "pixelsPerUnit": 32,
+                "rect": "(x:128.00, y:128.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_07",
+                "pixelsPerUnit": 32,
+                "rect": "(x:256.00, y:128.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              },
+              {
+                "name": "Cultivation_Working_08",
+                "pixelsPerUnit": 32,
+                "rect": "(x:384.00, y:128.00, width:128.00, height:128.00)",
+                "pivot": "(64.00, 64.00)",
+                "path": "Assets/Sprites/Facility/Cultivation/Cultivation.png"
+              }
+            ]
+          }
+        ],
+        "creatureVisualScale": "(0.50, 0.50, 0.50)",
+        "facilityVisualScale": "(0.50, 0.50, 0.50)",
+        "anchor": "(0.00, 0.80, 0.00)",
+        "bubbleSize": "(100.00, 36.00)",
+        "buildSceneIncluded": false
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Dev\\Unity\\Doom_Inc\\UnityProject"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

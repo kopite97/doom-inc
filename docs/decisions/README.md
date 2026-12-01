@@ -50,3 +50,9 @@
 | [TECH-019](TECH-019-facility-art-and-committed-events.md) | 시설별 프레임·실제 생산/이전 성공 관찰·화면 소유 반응 | [PLAN-029](../plans/PLAN-029-laboratory-processing-cultivation-storage-art.md) |
 | [TECH-020](TECH-020-balance-so-runtime-state.md) | 프로토타입의 종류별 밸런스 SO와 개체별 런타임 상태, 본편의 SO 적용 방향 | [사전준비 1단계](../todo/pre-production/development-order/01-data-and-state.md) |
 | [TECH-021](TECH-021-prototype-scene-flow.md) | 첫 프로토타입의 네 씬, 시작 선택 세 단계, 모든 씬 전환의 공용 로딩 | [사전준비 10단계](../todo/pre-production/development-order/10-session-and-content.md) |
+| [TECH-022](TECH-022-prototype-state-and-persistence-contracts.md) | 프로토타입·본편 공통 상태 소유·정의/실행 ID·생성/복원·파일 저장/결과 보존 계약. 본편 적용 확대 근거는 해당 문서 | [PLAN-044](../plans/PLAN-044-prototype-data-state-and-save-contracts.md) |
+| [TECH-023](TECH-023-prototype-prefab-authoring.md) | 대표 정의·개별 상태·프레임 재생·말풍선 기준점과 독립 검수 씬 | [PLAN-045](../plans/PLAN-045-prototype-prefab-authoring.md) |
+| [TECH-024](TECH-024-map-spatial-query-direction.md) | Spatial Hash 적용 요청·배열 격자 대안·조회와 경로 탐색의 책임 및 최적화 권고안. 아직 미구현 | [사전준비 3단계](../todo/pre-production/development-order/03-world-and-session.md) |
+| [TECH-025](TECH-025-central-world-update.md) | 중앙 갱신·A* 간격/예산. 기능별 독립 등록 분류는 TECH-026으로 대체 | [PLAN-046](../plans/PLAN-046-prototype-world-and-spatial-foundation.md) |
+| [TECH-026](TECH-026-entity-lifecycle-and-update-ownership.md) | 종류별 관리자의 단일 수명 경계·개체 상태 원본·View 표시·단계별 구현/후속 참조 기준 | [PLAN-046](../plans/PLAN-046-prototype-world-and-spatial-foundation.md) |
+| [TECH-027](TECH-027-first-cultivation-and-individual-stats.md) | 첫 배양 회차·개체별 능력치·인간/생명체 공통 계산과 저장 경계 | [PLAN-047](../plans/PLAN-047-prototype-first-cultivation.md) |

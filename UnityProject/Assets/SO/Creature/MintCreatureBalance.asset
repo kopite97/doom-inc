@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e1cfa7a2a236da443b6bf3710ca5ee82, type: 3}
+  m_Name: MintCreatureBalance
+  m_EditorClassIdentifier: MobileGame.Foundation::DoomInc.Prototype.CreatureBalanceDefinition
+  definitionId: mint-creature
+  holdingCost: 1
+  maximumHealth: 100
+  movementSpeed: 2
+  generationRange:
+    minimumHealth: 90
+    maximumHealth: 110
+    minimumSpeed: 1.8
+    maximumSpeed: 2.2
+  birthTrait: {fileID: 11400000, guid: 6faa509df817f7d45b8cfe87d6f08c87, type: 2}
+  traitProbability: 0.25

@@ -5,7 +5,7 @@
 ## 시작할 자료
 
 [아키텍처 지침](../../architecture.md)과 기술 결정 이력에 기존 데이터·저장 방식이 있다.
-새 프로토타입은 [프리팹 편집과 데이터 분리](../../implementation.md#프리팹-편집과-데이터-분리)에 따라 밸런스 원본을 SO로 관리한다. 개체별 런타임 상태와 세션 상태에서 저장할 값을 고른다. 세이브 파일 형식은 별도로 정한다.
+새 프로토타입은 [프리팹 편집과 데이터 분리](../../implementation.md#프리팹-편집과-데이터-분리)에 따라 밸런스 원본을 SO로 관리한다. 개체·세션 상태와 JSON 저장 기록의 분리는 [TECH-022](../../../decisions/TECH-022-prototype-state-and-persistence-contracts.md), 저장 시점·판별 최신 저장·실패 복구는 [저장 기획](../../../game-design/experience/wireframes/session/README.md#프로토타입-저장과-재개)을 따른다. 실제 구현 검증은 기능별 단계에서 수행한다.
 
 ## 준비 방법
 

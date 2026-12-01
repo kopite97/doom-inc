@@ -1,0 +1,48 @@
+{
+  "status": "completed",
+  "duration": 4.09,
+  "summary": {
+    "total": 5,
+    "passed": 4,
+    "failed": 1,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "DoomInc.Tests.World.Play.WorldFoundationPlayModeTests.BackupRecoveryRequiresConfirmationAndLocalizationRefreshes",
+      "Status": "Passed",
+      "Duration": 0.9065208,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.Play.WorldFoundationPlayModeTests.FileFailureKeepsLiveStateAndBootstrapUsesCommonWorldInitialization",
+      "Status": "Passed",
+      "Duration": 1.4576638,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.Play.WorldFoundationPlayModeTests.OneDriverAdvancesAnimationAndViewVisibilityDoesNotRemoveLogic",
+      "Status": "Passed",
+      "Duration": 0.5923385,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.Play.WorldFoundationPlayModeTests.PreparationFailureCanRetryAndCameraRemainsClampedWhilePaused",
+      "Status": "Passed",
+      "Duration": 0.5537559,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.Play.WorldFoundationPlayModeTests.ProductStartsWithoutDiagnosticEntitiesAndUiSaveLoadPreservesState",
+      "Status": "Failed",
+      "Duration": 0.4670164,
+      "Message": "  Expected: 421\r\n  But was:  418\r\n",
+      "StackTrace": "at DoomInc.Tests.World.Play.WorldFoundationPlayModeTests+<ProductStartsWithoutDiagnosticEntitiesAndUiSaveLoadPreservesState>d__5.MoveNext () [0x0013a] in C:\\Dev\\Unity\\Doom_Inc\\UnityProject\\Assets\\Scripts\\Tests\\PlayMode\\World\\WorldFoundationPlayModeTests.cs:40\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@bd7f943e9647\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 77262c578f63f7d428c31255902ca9b2, type: 3}
+  m_Name: FirstPortableCultivation
+  m_EditorClassIdentifier: MobileGame.Foundation::DoomInc.Prototype.PortableCultivationDefinition
+  definitionId: first-portable-cultivation
+  protagonist: {fileID: 11400000, guid: ab34406c37fd46041b6a0a80f61a956c, type: 2}
+  assistant: {fileID: 11400000, guid: 4f329db446dd52d499bc146d39595b34, type: 2}
+  creature: {fileID: 11400000, guid: 432e2223ee6b90d4a9c81fd3f67d94dc, type: 2}
+  biomass: {fileID: 11400000, guid: 03d63855cca19d647b40304c1b1dcbcc, type: 2}
+  wood: {fileID: 11400000, guid: 1321819cfc9670e42aaf43854b0d9f33, type: 2}
+  stone: {fileID: 11400000, guid: 980352b9948faed4f965473f3928de93, type: 2}
+  meeting: {fileID: 11400000, guid: 255c0f81f42919848831c78f598913e5, type: 2}
+  guide: {fileID: 11400000, guid: e075f38b51a031e43a1e00fdc37edb04, type: 2}
+  materialCost: 10
+  holdingLimit: 5
+  initialWood: 20
+  initialStone: 10
+  workRequired: 20

@@ -44,8 +44,8 @@
 - 개인 PC 절대 경로·기기 식별값은 공용 실행법에 하드코딩하지 않고 필요한 입력으로 받는다.
 - 비밀값·서명 키를 지침이나 PLAN에 기록하지 않는다.
 
-현재 문서 체계 검사 명령은 저장소 루트의 `node scripts/validate-agent-docs.mjs`다.
-이는 문서·PLAN 검사이며 Unity 컴파일·테스트·빌드 실행을 대신하지 않는다.
+저장소 루트의 `node scripts/validate-agent-docs.mjs`는 문서·PLAN 검사이며 Unity 컴파일·테스트·빌드 실행을 대신하지 않는다.
+새 프로토타입의 대표 프리팹 생성·편집·독립 검수 씬과 테스트 명령은 [PLAN-045 실행법](../plans/evidence/PLAN-045/README.md#실행과-편집-방법)을 따른다. 기존 게임 생성 메뉴와 구분한다.
 확인된 설치·Editor 실행·MCP 연결·최소 테스트와 적용 한계는 [PLAN-002](../plans/PLAN-002-unity-environment.md)를 참조한다. Android 빌드·실기기 검증은 후속 작업이다.
 
 ## 현재 프로젝트 열기와 CLI 제어

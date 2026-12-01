@@ -1,0 +1,34 @@
+{
+  "status": "completed",
+  "duration": 1.84,
+  "summary": {
+    "total": 3,
+    "passed": 0,
+    "failed": 3,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "DoomInc.Tests.Cultivation.Play.FirstCultivationFlowTests.DialogueSelectionCultivationAndFileRestoreUseActualViews",
+      "Status": "Failed",
+      "Duration": 0.7169643,
+      "Message": "  Expected: 2\r\n  But was:  0\r\n",
+      "StackTrace": "at DoomInc.Tests.Cultivation.Play.FirstCultivationFlowTests+<DialogueSelectionCultivationAndFileRestoreUseActualViews>d__7.MoveNext () [0x0002c] in C:\\Dev\\Unity\\Doom_Inc\\UnityProject\\Assets\\Scripts\\Tests\\PlayMode\\Cultivation\\FirstCultivationFlowTests.cs:44\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@bd7f943e9647\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "DoomInc.Tests.Cultivation.Play.FirstCultivationFlowTests.LocaleSwitchAndTutorialPreferenceSurviveNewSession",
+      "Status": "Failed",
+      "Duration": 0.4858722,
+      "Message": "  Expected: False\r\n  But was:  True\r\n",
+      "StackTrace": "at DoomInc.Tests.Cultivation.Play.FirstCultivationFlowTests+<LocaleSwitchAndTutorialPreferenceSurviveNewSession>d__8.MoveNext () [0x00032] in C:\\Dev\\Unity\\Doom_Inc\\UnityProject\\Assets\\Scripts\\Tests\\PlayMode\\Cultivation\\FirstCultivationFlowTests.cs:64\r\nat UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@bd7f943e9647\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44\r\n"
+    },
+    {
+      "FullName": "DoomInc.Tests.Cultivation.Play.FirstCultivationFlowTests.SessionReplacementAndHiddenViewsKeepSingleOwnership",
+      "Status": "Failed",
+      "Duration": 0.5159393,
+      "Message": "System.NullReferenceException : Object reference not set to an instance of an object",
+      "StackTrace": "  at DoomInc.Tests.Cultivation.Play.FirstCultivationFlowTests+<SessionReplacementAndHiddenViewsKeepSingleOwnership>d__9.MoveNext () [0x00061] in C:\\Dev\\Unity\\Doom_Inc\\UnityProject\\Assets\\Scripts\\Tests\\PlayMode\\Cultivation\\FirstCultivationFlowTests.cs:76 \r\n  at UnityEngine.TestTools.TestEnumerator+<Execute>d__7.MoveNext () [0x0003a] in .\\Library\\PackageCache\\com.unity.test-framework@bd7f943e9647\\UnityEngine.TestRunner\\NUnitExtensions\\Attributes\\TestEnumerator.cs:44 "
+    }
+  ]
+}

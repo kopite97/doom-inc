@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="editmode" tests="33" failures="0" skipped="0" time="1.21">
+  <properties>
+    <property name="source" value="editmode-lifecycle-final.json; converted from Pipeline status JSON, not native Unity XML" />
+  </properties>
+  <testcase name="DoomInc.Tests.PrefabAuthoringTests.EditingLinkedBalanceChangesNewInstancesAndRestoresAsset" time="0.1279032" />
+  <testcase name="DoomInc.Tests.PrefabAuthoringTests.FrameTimingMatchesDeliveredArtAndMissingFrameIsRejected" time="0.0045972" />
+  <testcase name="DoomInc.Tests.PrefabAuthoringTests.MissingOrInvalidDefinitionsFailExplicitly" time="0.0007576" />
+  <testcase name="DoomInc.Tests.PrefabAuthoringTests.PrefabReferencesLoadAndMissingDefinitionFails" time="0.0056986" />
+  <testcase name="DoomInc.Tests.PrefabAuthoringTests.RepeatedSetupPreservesEditedValuesAndAssetGuids" time="0.1116503" />
+  <testcase name="DoomInc.Tests.PrefabAuthoringTests.SharedDefinitionsDoNotShareHealthOrDurability" time="0.0010948" />
+  <testcase name="DoomInc.Tests.World.MapSpatialTests.BoundsOverlapAndRemovalAreAtomic" time="0.0086147" />
+  <testcase name="DoomInc.Tests.World.MapSpatialTests.CreaturesShareCellsButCannotOverlapStaticOccupancy" time="0.0030898" />
+  <testcase name="DoomInc.Tests.World.MovementPathTests.AStarMatchesIndependentDijkstraAndDoesNotCutCorners" time="0.0066841" />
+  <testcase name="DoomInc.Tests.World.MovementPathTests.InflightDiagonalIsProtectedAndFutureObstacleInvalidatesSafely" time="0.0071603" />
+  <testcase name="DoomInc.Tests.World.MovementPathTests.MovementIsTimeBasedAndReusesPath(0.1d)" time="0.0007456" />
+  <testcase name="DoomInc.Tests.World.MovementPathTests.MovementIsTimeBasedAndReusesPath(0.25d)" time="0.000213" />
+  <testcase name="DoomInc.Tests.World.MovementPathTests.MovementIsTimeBasedAndReusesPath(1.0d)" time="0.0001502" />
+  <testcase name="DoomInc.Tests.World.MovementPathTests.UnreachableDoesNotRetryUntilMapChangesAndRemovedTargetCancels" time="0.0009418" />
+  <testcase name="DoomInc.Tests.World.PathRequestTests.AdmissionIntervalAndTotalBudgetIncludeReconstruction" time="0.0011568" />
+  <testcase name="DoomInc.Tests.World.PathRequestTests.LatestRequestWinsAndUrgentFloodDoesNotStarveNormal" time="0.0005545" />
+  <testcase name="DoomInc.Tests.World.PathRequestTests.TraversalChangeMarksSearchStale" time="0.0003268" />
+  <testcase name="DoomInc.Tests.World.SpatialQueryTests.MovementWithinAndAcrossBucketsUsesLatestPositionAndStableTies" time="0.0024139" />
+  <testcase name="DoomInc.Tests.World.SpatialQueryTests.QueriesMatchBruteForceAcrossEdgesAndLargeFootprints" time="0.0048375" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.AutoSaveExcludesPauseLoadingAndRetriesWithoutLosingElapsedTime" time="0.0629897" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.CorruptionRequiresExplicitBackupRecoveryAndRecoveryFailurePreservesFiles" time="0.0388277" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.EndedRunRefusesCurrentBackupAndSave(&quot;result.json&quot;)" time="0.020418" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.EndedRunRefusesCurrentBackupAndSave(&quot;result.pending.json&quot;)" time="0.0150827" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(&quot;directory&quot;)" time="0.0279362" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(&quot;write&quot;)" time="0.0232237" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(&quot;verify&quot;)" time="0.02456" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(&quot;commit&quot;)" time="0.0258126" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.IncompatibleCurrentCannotBeOverwrittenByBackupRecovery" time="0.020293" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.InvalidCandidatesNeverPublishAndMissingFieldsAreRejected" time="0.0033316" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.OldCompletionCannotResetNewSessionsSaveState" time="0.0140196" />
+  <testcase name="DoomInc.Tests.World.WorldPersistenceTests.RealFileRoundTripPreservesSourceAndRebuildsCachesAcrossRuns" time="0.0177609" />
+  <testcase name="DoomInc.Tests.World.WorldUpdateTests.NewSessionClearsOldRequestsAndOwnsIndependentState" time="0.0010773" />
+  <testcase name="DoomInc.Tests.World.WorldUpdateTests.PauseLoadingAndDisposedSessionsDoNotAdvanceLogicOrPresentationTime" time="0.000757" />
+</testsuite>

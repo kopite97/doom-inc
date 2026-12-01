@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "command": "command",
+  "data": {
+    "command": "script eval",
+    "parameters": {
+      "code": "return DoomInc.Prototype.Editor.PrefabAuthoringSetup.DescribePreview();"
+    },
+    "result": {
+      "output": null,
+      "diagnostics": [],
+      "success": true,
+      "result": {
+        "frame": 1,
+        "realtime": 0.7440797,
+        "ShowUI": true,
+        "DisplayScale": 1,
+        "screen": {
+          "width": 491,
+          "height": 504
+        },
+        "camera": {
+          "orthographicSize": 5,
+          "position": "(0.00, 0.00, -10.00)"
+        },
+        "creatures": [
+          {
+            "health": 100,
+            "FrameIndex": 0,
+            "Paused": true,
+            "motion": "Idle",
+            "sprite": "PrototypeSupport_Idle_Down_01",
+            "bounds": "(1.00, 1.00, 0.10)",
+            "bubbles": 1
+          },
+          {
+            "health": 100,
+            "FrameIndex": 0,
+            "Paused": true,
+            "motion": "Idle",
+            "sprite": "PrototypeSupport_Idle_Down_01",
+            "bounds": "(1.00, 1.00, 0.10)",
+            "bubbles": 1
+          }
+        ],
+        "facilities": [
+          {
+            "durability": 200,
+            "FrameIndex": 0,
+            "sprite": "Cultivation_Idle_01",
+            "bounds": "(2.00, 2.00, 0.10)"
+          },
+          {
+            "durability": 200,
+            "FrameIndex": 0,
+            "sprite": "Cultivation_Idle_01",
+            "bounds": "(2.00, 2.00, 0.10)"
+          }
+        ]
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Dev\\Unity\\Doom_Inc\\UnityProject"
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

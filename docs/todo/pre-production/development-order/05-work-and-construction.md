@@ -1,7 +1,7 @@
 # 5. 자율 작업과 첫 건설
 
-- 정리일: 2026-12-01
-- 상태: 개발 순서 검토안. [공통 원칙과 문서의 역할](README.md)을 따른다.
+- 정리일: 2026-12-02
+- 상태: 개발 순서 검토안. 실행 후보 [PLAN-048](../../../plans/PLAN-048-prototype-autonomous-work-and-construction.md)은 proposed이며 구현 미착수다. [공통 원칙과 문서의 역할](README.md)을 따른다.
 
 ## 목표
 
@@ -32,6 +32,8 @@
 - 작업 중단을 모두 같은 방식으로 처리하지 않는다. 운반물·건설 진행·생산 회차의 보존 규칙을 각각 확인한다.
 
 ## 기준 문서
+
+작업 판단·시설 가공·생성/제거를 설계할 때 [TECH-026](../../../decisions/TECH-026-entity-lifecycle-and-update-ownership.md)을 필수로 읽고 해당 PLAN에 담당 소유자·갱신 주기·상태 전이/복원 검증을 명시한다. PLAN-046은 최소 수명·공간 기반이며 실제 생산·작업 루프의 구현 완료를 뜻하지 않는다.
 
 [작업](../../../game-design/systems/work.md) · [물류](../../../game-design/systems/logistics.md) · [건설](../../../game-design/systems/construction.md) · [생산](../../../game-design/systems/production.md)
 

@@ -1,0 +1,33 @@
+{
+  "success": false,
+  "command": "command",
+  "data": {
+    "command": "script run",
+    "parameters": {
+      "file": "Temp/Inspect047.cs",
+      "entry": "Inspect047.State",
+      "args": "[\"birth\",\"ko\"]"
+    },
+    "result": {
+      "diagnostics": [],
+      "compileMs": 27,
+      "executeMs": 29966,
+      "assemblyName": "PipelineRunScript_Inspect047_3c2c957898f64583865d3d15845e5ccf",
+      "success": false,
+      "error": "Runtime Error",
+      "errorDetails": "Exception: Exception of type 'System.Exception' was thrown.\n  at Inspect047.State (System.String phase, System.String language) [0x000de] in C:\\Dev\\Unity\\Doom_Inc\\UnityProject\\Temp\\Inspect047.cs:9 \r\n  at Unity.Pipeline.Editor.Commands.Scripts.RunScriptCommand.RunEphemeral (System.String file, System.String entry, Newtonsoft.Json.Linq.JArray args, System.String[] references, System.String[] defines, System.Boolean pdb, System.Boolean dryRun, System.TimeSpan timeout, System.Diagnostics.Stopwatch total) [0x004c9] in .\\Library\\PackageCache\\com.unity.pipeline@363b8bb9e91d\\Editor\\Commands\\Scripts\\RunScriptCommand.cs:253 "
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Dev\\Unity\\Doom_Inc\\UnityProject"
+    }
+  },
+  "errors": [
+    {
+      "code": "COMMAND_FAILED",
+      "message": "Runtime Error"
+    }
+  ],
+  "warnings": []
+}

@@ -35,6 +35,8 @@
 
 ## 기준 문서
 
+시설 회차 진행·중단/재개·탄생을 설계할 때 [TECH-026](../../../decisions/TECH-026-entity-lifecycle-and-update-ownership.md)을 필수로 읽고 해당 PLAN에 연결한다. 시설/생명체의 담당 관리자 경계에서 상태를 전이하며, 생산 갱신 주기·필요한 내부 활성 목록·복원 검증은 이 단계의 실제 기능으로 구체화한다.
+
 [프로토타입 범위](../../../agents/pre-production/direction/scope.md) · [생명체](../../../game-design/systems/creatures.md) · [배양](../../../game-design/systems/cultivation.md) · [인터페이스](../../../game-design/experience/interface.md)
 
 [전체 개발 순서](README.md)

@@ -1,7 +1,7 @@
 # 1. 데이터·상태·저장 경계 결정
 
 - 정리일: 2026-12-01
-- 상태: 개발 순서 검토안. [공통 원칙과 문서의 역할](README.md)을 따른다.
+- 상태: 개발 순서와 확인 기준. 설계 계약은 [TECH-022](../../../decisions/TECH-022-prototype-state-and-persistence-contracts.md), 설계 작업과 검토 증거는 [PLAN-044](../../../plans/PLAN-044-prototype-data-state-and-save-contracts.md)에 연결한다. 실제 구현 검증은 후속이며 [공통 원칙과 문서의 역할](README.md)을 따른다.
 
 ## 목표
 
@@ -27,7 +27,7 @@
 
 ## 남은 결정과 범위 경계
 
-- 생명체 능력치의 세부 항목·무작위 범위, 세이브 파일 형식·저장 시점·오류 복구·버전 정책은 미정이다.
+- 생명체 능력치의 세부 항목·무작위 범위는 해당 기능 착수 전 결정한다. 저장 시점·판별 슬롯·실패·복구 정책은 [기획 원본](../../../game-design/experience/wireframes/session/README.md#프로토타입-저장과-재개), JSON 기록·ID·소유·복원·호환 계약은 [TECH-022](../../../decisions/TECH-022-prototype-state-and-persistence-contracts.md)를 따른다. 실제 serializer·파일 교체 구현은 후속 PLAN에서 환경을 확인해 선택한다.
 - 기존 저장과의 호환, 외부 저장 패키지·클라우드·네트워크 도입을 자동으로 포함하지 않는다.
 - 이번 단계에서 모든 시스템의 최종 스키마나 범용 프레임워크를 완성할 필요는 없다.
 

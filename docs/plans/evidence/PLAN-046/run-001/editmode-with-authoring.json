@@ -1,0 +1,237 @@
+{
+  "status": "completed",
+  "duration": 0.55,
+  "summary": {
+    "total": 32,
+    "passed": 32,
+    "failed": 0,
+    "skipped": 0,
+    "inconclusive": 0
+  },
+  "results": [
+    {
+      "FullName": "DoomInc.Tests.PrefabAuthoringTests.EditingLinkedBalanceChangesNewInstancesAndRestoresAsset",
+      "Status": "Passed",
+      "Duration": 0.1211985,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.PrefabAuthoringTests.FrameTimingMatchesDeliveredArtAndMissingFrameIsRejected",
+      "Status": "Passed",
+      "Duration": 0.0037551,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.PrefabAuthoringTests.MissingOrInvalidDefinitionsFailExplicitly",
+      "Status": "Passed",
+      "Duration": 0.0005131,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.PrefabAuthoringTests.PrefabReferencesLoadAndMissingDefinitionFails",
+      "Status": "Passed",
+      "Duration": 0.0051995,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.PrefabAuthoringTests.RepeatedSetupPreservesEditedValuesAndAssetGuids",
+      "Status": "Passed",
+      "Duration": 0.1359082,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.PrefabAuthoringTests.SharedDefinitionsDoNotShareHealthOrDurability",
+      "Status": "Passed",
+      "Duration": 0.0008874,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MapSpatialTests.BoundsOverlapAndRemovalAreAtomic",
+      "Status": "Passed",
+      "Duration": 0.007217,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MapSpatialTests.CreaturesShareCellsButCannotOverlapStaticOccupancy",
+      "Status": "Passed",
+      "Duration": 0.0013483,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MovementPathTests.AStarMatchesIndependentDijkstraAndDoesNotCutCorners",
+      "Status": "Passed",
+      "Duration": 0.0034509,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MovementPathTests.InflightDiagonalIsProtectedAndFutureObstacleInvalidatesSafely",
+      "Status": "Passed",
+      "Duration": 0.0042505,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MovementPathTests.MovementIsTimeBasedAndReusesPath(0.1d)",
+      "Status": "Passed",
+      "Duration": 0.0004527,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MovementPathTests.MovementIsTimeBasedAndReusesPath(0.25d)",
+      "Status": "Passed",
+      "Duration": 9.93E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MovementPathTests.MovementIsTimeBasedAndReusesPath(1.0d)",
+      "Status": "Passed",
+      "Duration": 7.71E-05,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.MovementPathTests.UnreachableDoesNotRetryUntilMapChangesAndRemovedTargetCancels",
+      "Status": "Passed",
+      "Duration": 0.0007932,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.PathRequestTests.AdmissionIntervalAndTotalBudgetIncludeReconstruction",
+      "Status": "Passed",
+      "Duration": 0.0007552,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.PathRequestTests.LatestRequestWinsAndUrgentFloodDoesNotStarveNormal",
+      "Status": "Passed",
+      "Duration": 0.0002826,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.PathRequestTests.TraversalChangeMarksSearchStale",
+      "Status": "Passed",
+      "Duration": 0.0001846,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.SpatialQueryTests.MovementWithinAndAcrossBucketsUsesLatestPositionAndStableTies",
+      "Status": "Passed",
+      "Duration": 0.0017608,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.SpatialQueryTests.QueriesMatchBruteForceAcrossEdgesAndLargeFootprints",
+      "Status": "Passed",
+      "Duration": 0.003695,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.AutoSaveExcludesPauseLoadingAndRetriesWithoutLosingElapsedTime",
+      "Status": "Passed",
+      "Duration": 0.0447477,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.CorruptionRequiresExplicitBackupRecoveryAndRecoveryFailurePreservesFiles",
+      "Status": "Passed",
+      "Duration": 0.0287019,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.EndedRunRefusesCurrentBackupAndSave(\"result.json\")",
+      "Status": "Passed",
+      "Duration": 0.0130582,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.EndedRunRefusesCurrentBackupAndSave(\"result.pending.json\")",
+      "Status": "Passed",
+      "Duration": 0.0128417,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(\"directory\")",
+      "Status": "Passed",
+      "Duration": 0.0185332,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(\"write\")",
+      "Status": "Passed",
+      "Duration": 0.0177634,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(\"verify\")",
+      "Status": "Passed",
+      "Duration": 0.0206051,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.FailedWritesPreserveCurrentBackupAndLiveSession(\"commit\")",
+      "Status": "Passed",
+      "Duration": 0.0206427,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.InvalidCandidatesNeverPublishAndMissingFieldsAreRejected",
+      "Status": "Passed",
+      "Duration": 0.0040652,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.OldCompletionCannotResetNewSessionsSaveState",
+      "Status": "Passed",
+      "Duration": 0.0118163,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldPersistenceTests.RealFileRoundTripPreservesSourceAndRebuildsCachesAcrossRuns",
+      "Status": "Passed",
+      "Duration": 0.0149256,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldUpdateTests.NewSessionClearsOldRequestsAndOwnsIndependentState",
+      "Status": "Passed",
+      "Duration": 0.0004947,
+      "Message": null,
+      "StackTrace": null
+    },
+    {
+      "FullName": "DoomInc.Tests.World.WorldUpdateTests.PauseLoadingAndDisposedSessionsDoNotAdvanceLogicOrPresentationTime",
+      "Status": "Passed",
+      "Duration": 0.0006273,
+      "Message": null,
+      "StackTrace": null
+    }
+  ]
+}

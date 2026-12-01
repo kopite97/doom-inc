@@ -1,7 +1,7 @@
 # 4. 조수의 첫 배양
 
-- 정리일: 2026-12-01
-- 상태: 개발 순서 검토안. [공통 원칙과 문서의 역할](README.md)을 따른다.
+- 정리일: 2026-12-02
+- 상태: [PLAN-047](../../../plans/PLAN-047-prototype-first-cultivation.md) 개발 완료. 기능·저장/실패·Editor 화면 증거는 해당 PLAN에서 확인한다. [공통 원칙과 문서의 역할](README.md)을 따른다.
 
 ## 목표
 
@@ -27,10 +27,12 @@
 
 ## 남은 결정과 범위 경계
 
-- 원료 수량·작업 시간·탄생 능력치의 구체 값과 실제 문구는 해당 기획 상태에 따라 결정한다.
+- 4단계 초기 수치와 최소 트레잇은 PLAN-047 승인으로 채택했다. [TECH-027](../../../decisions/TECH-027-first-cultivation-and-individual-stats.md)과 기획 원본을 따르며 최종 밸런스/후속 능력치는 별도로 정한다.
 - 첫 탄생은 튜토리얼 종료 지점이며 프로토타입 전체의 종료 지점이 아니다. 조수 비상 배양의 손실 복구 검증은 8단계에서 연결한다.
 
 ## 기준 문서
+
+생명체 생성·상태·View 연결을 구현할 때 [TECH-026](../../../decisions/TECH-026-entity-lifecycle-and-update-ownership.md)을 읽고 해당 PLAN의 기준에 연결한다. 종류별 관리자의 단일 수명 경로를 사용하고 외부 갱신 목록에 각각 등록하지 않는다.
 
 [초반 플레이](../../../game-design/experience/early-game.md) · [주인공과 조수](../../../game-design/experience/characters.md) · [인터페이스](../../../game-design/experience/interface.md)
 
